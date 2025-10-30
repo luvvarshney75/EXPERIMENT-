@@ -1,0 +1,21 @@
+h2 {
+color: rgb(237, 241, 23);
+ font size: 250px;
+background-color: blue;
+padding :50px
+
+} 
+h3{
+
+color: rgb(237, 241, 23);
+ font size: 300px;
+background-color:green;
+padding :10px;
+
+
+}
+input {
+width: 500px ;
+height:35px;
+
+}
